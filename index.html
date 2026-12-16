@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover"
+    />
+    <link rel="icon" href="data:," />
+    <title>Удмурт гур · Домой</title>
+    <script type="module" crossorigin src="./index-BEWDdbVs.js"></script>
+    <link rel="stylesheet" crossorigin href="./index-BTFIzUli.css">
+  </head>
+  <body>
+    <canvas></canvas>
+    <div id="hud" hidden>
+      <header>
+        <button id="hint"></button><button id="journal" hidden>Книга</button
+        ><button id="menu">Ⅱ</button>
+      </header>
+      <div id="timers"></div>
+      <div id="joy"><i></i></div>
+      <div id="foot">
+        <button id="passage" hidden></button
+        ><progress hidden max="100" value="0" id="portion"></progress>
+        <div id="msg"></div>
+        <button id="back" hidden>Положить</button> <button id="zoom"></button>
+      </div>
+    </div>
+    <dialog id="book">
+      <small id="folio"></small>
+      <h2></h2>
+      <nav id="index"></nav>
+      <article></article>
+      <button id="cook">Готовить</button>
+      <footer>
+        <button id="prev">‹</button><button id="close">Закрыть</button
+        ><button id="next">›</button>
+      </footer>
+    </dialog>
+    <dialog id="settings">
+      <small>УДМУРТ ГУР　/　ДОМOЙ</small>
+      <h2>Пауза</h2>
+      <label><input type="checkbox" id="easy" /> Упрощённые жесты</label>
+      <label
+        >Графика
+        <select id="quality">
+          <option>Auto</option>
+          <option>Low</option>
+          <option>Medium</option>
+          <option>High</option>
+        </select></label
+      >
+      <p>
+        WASD или джойстик · поворот свайпом · масштаб колесом или щипком.
+        Нажмите на цель сверху, чтобы выбрать другое дело.
+      </p>
+      <details>
+        <summary>Знакомые предметы</summary>
+        <p id="words"></p>
+      </details>
+      <p>
+        Русский текст для проверки. Удмуртская редакция ожидается. До подачи
+        изменения при выходе теряются.
+      </p>
+      <button id="reset">Начать заново</button>
+      <button id="resume">Продолжить</button>
+    </dialog>
+    <div id="subtitle" hidden></div>
+    <dialog id="credits">
+      <small>УСЬТОН · УДМУРТ ГУР</small>
+      <h2></h2>
+      <p>
+        Спасибо за угощение!<br />Семейная книга · игровая версия для проверки
+      </p>
+      <p>Повторить отдельно</p>
+      <div id="again"></div>
+      <footer>
+        <button id="home">В дом</button><button id="new">Новая игра</button>
+      </footer>
+    </dialog>
+    <div id="load">
+      Удмурт гур<small>ЗИМНЕЕ УТРО　 ·　 ВОЗВРАЩЕНИЕ ДОМОЙ</small>
+    </div>
+  </body>
+</html>
